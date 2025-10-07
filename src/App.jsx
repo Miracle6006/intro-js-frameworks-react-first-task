@@ -1,5 +1,5 @@
 import ProfileCard from "./components/ProfileCard";
-import "../app.css"
+import "./app.css"
 
 export default function App() {
   return (
