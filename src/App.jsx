@@ -1,6 +1,10 @@
 import ProfileCard from "./components/ProfileCard";
 import "./app.css"
 
+import OgbonnaImg from "./assets/Ogbonna.jpg"
+import AdaImg from "./assets/ada.jpg.png"  
+import SarahImg from "./assets/Sarah.jpg"
+
 export default function App() {
   return (
     <div className="app">
@@ -8,17 +12,17 @@ export default function App() {
       <div className="card-container">
         <ProfileCard
           name="Ogbonna Miracle Marvel"
-          image="https://via.placeholder.com/150"
+          image={OgbonnaImg}
           description="System Administrator with a passion for cloud solutions and enterprise apps."
         />
         <ProfileCard
           name="Ada Johnson"
-          image="https://via.placeholder.com/150/4caf50/ffffff"
+          image={AdaImg}
           description="Frontend Developer who loves crafting modern UI and engaging user experiences."
         />
         <ProfileCard
-          name="Michael Smith"
-          image="https://via.placeholder.com/150/2196f3/ffffff"
+          name="Sarah Smith"
+          image={SarahImg}
           description="Data Analyst skilled in turning raw data into actionable business insights."
         />
       </div>
